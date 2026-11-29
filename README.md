@@ -28,6 +28,10 @@ The app targets Windows only. Generated build output, NuGet intermediates, Visua
 - SQLite race result storage
 - Per-bicycle TCP, serial COM, or Bluetooth Classic SPP virtual COM configuration
 
+## Project status
+
+BikeRaceSystem is a volunteer-built program for schoolchildren. Development is paused while I wait for replacement sensor hardware. I implemented the sensor communication based on the requirements given to me, but it turned out not to work with the hardware available for the project. A different device is planned, and the person the program was made for liked the work completed so far. Sensor-based racing still needs to be verified with the replacement hardware.
+
 ## Screenshots
 
 ### Home screen
@@ -40,7 +44,7 @@ The app targets Windows only. Generated build output, NuGet intermediates, Visua
 
 ### Extended race display
 
-![Extended race display](docs/screenshots/extended-race.png)
+![Extended race display](docs/screenshots/extended-race.jpg)
 
 ### Settings page
 
