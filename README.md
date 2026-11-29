@@ -28,6 +28,24 @@ The app targets Windows only. Generated build output, NuGet intermediates, Visua
 - SQLite race result storage
 - Per-bicycle TCP, serial COM, or Bluetooth Classic SPP virtual COM configuration
 
+## Screenshots
+
+### Home screen
+
+![BikeRaceSystem home screen](docs/screenshots/home.png)
+
+### Race control window
+
+![Race control window](docs/screenshots/race-control.png)
+
+### Extended race display
+
+![Extended race display](docs/screenshots/extended-race.png)
+
+### Settings page
+
+![BikeRaceSystem settings page](docs/screenshots/settings.png)
+
 ## Assets
 
 This project contains images generated with AI.
